@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+}
+
+.nav_bar {
+    width: 960px;
+    height: 50px;
+    background-color: #f0fdf4;
+    border-radius: 12px;
+    display: flex;
+    gap: 18px;
+    padding: 5px;
+    box-shadow: 0 2px 8px rgba(34, 197, 94, 0.1);
+}
+
+.nav_op {
+    flex: 1;
+    height: 40px;
+    background-color: white;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(34, 197, 94, 0.15);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.material-symbols-outlined {
+    font-size: 100px;
+}
+
+.nav_op:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.25);
+    background-color: #f0fdf4;
+}
+
+.div-mover {
+    display: flex;
+    justify-content: center;
+}
+
+.titleG {
+    width: 100%;
+    text-align: center;
+    margin-top: 60px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#img-container {
+    width: 900px;
+    height: 500px;
+    border-radius: 16px;
+}
+
+#title1 {
+    font-size: 128px;
+    font-weight: 900;
+    height: 130px;
+    margin: 0;
+    color: #000;
+    transition: all 0.3s ease;
+}
+
+#title1:hover {
+    transform: scale(1.02);
+    color: #22c55e;
+}
+
+/* linha verde */
+.titleG hr {
+    width: 1000px;
+    height: 3px;
+    border: none;
+    background: linear-gradient(90deg, transparent, #22c55e, transparent);
+    margin: 20px auto;
+}
+
+/* subtítulo */
+.titleG p {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 400;
+    color: #4b5563;
+}
+
+.carousell_div_mover {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousell_div_1 {
+    background-color: #f0fdf4;
+    width: 930px;
+    height: 530px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.12);
+    transition: box-shadow 0.3s ease;
+}
+
+.carousell_div_1:hover {
+    box-shadow: 0 6px 20px rgba(34, 197, 94, 0.18);
+}
+
+.carousell_div_2 {
+    background-color: #ffffff;
+    width: 900px;
+    height: 500px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.footer-1 {
+    background: linear-gradient(135deg, #1f2937, #111827);
+    border-radius: 12px;
+    height: 40px;
+    margin-top: 130px;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+}

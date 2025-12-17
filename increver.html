@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/inscriver.css">
+    <title>Cadastro - Sistema de Entregas</title>
+</head>
+<body>
+    <div class="div-mover">
+        <div class="nav_bar">
+            <div class="nav_op">
+                <h1>ENCOMENDAS</h1>
+            </div>
+            <div class="nav_op">
+                <h1>SUPORTE</h1>
+            </div>
+            <div class="nav_op">
+                <h1>CONTA</h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="div_l_mover">
+        <div class="div_l_1">
+            <div class="div_l_2">
+                <h2 class="form-title">Criar Conta</h2>
+                
+                <form class="form-wrapper">
+                    <div class="input_container">
+                        <label class="label_container" for="nome">NOME</label>
+                        <input class="input1_container" type="text" id="nome" placeholder="Digite seu nome completo">
+                    </div>
+
+                    <div class="input_container">
+                        <label class="label_container" for="telefone">TELEFONE</label>
+                        <input class="input1_container" type="text" id="telefone" placeholder="(00) 00000-0000" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <div class="input_container">
+                        <label class="label_container" for="senha">SENHA</label>
+                        <input class="input1_container" type="password" id="senha" placeholder="••••••••">
+                    </div>
+
+                    <div class="input_container">
+                        <label class="label_container" for="ndc">NÚMERO DA CASA</label>
+                        <input class="input1_container" id="ndc" type="text" placeholder="Ex: 123">
+                    </div>
+
+                    <div class="input_container">
+                        <label class="label_container" for="tdc">TIPO DA CONTA</label>
+                        <div class="select-wrapper">
+                            <select id="tdc">
+                                <option value="" selected disabled>Selecione o tipo</option>
+                                <option value="entregador">Entregador</option>
+                                <option value="cliente">Cliente</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input_container">
+                        <label class="label_container" for="cep">CEP</label>
+                        <input class="input1_container" type="text" id="cep" placeholder="00000-000">
+                    </div>
+
+                    <div class="button-container">
+                        <button type="submit" id="btn_cadastrar" class="btn-submit">INSCREVER</button>
+                    </div>
+                </form>
+
+                <div class="pop-up">
+
+                </div>
+            </div>
+        </div>
+            <script type="module" src="js/cadastrar.js"></script>
+            <script type="module" src="js/num-cep.js"></script>
+                
+</body>
+</html>
